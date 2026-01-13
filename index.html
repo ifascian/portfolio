@@ -1,21 +1,29 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial
-scale=1.0">
-<title>Meu Portfólio</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Meu Portfólio</title>
 </head>
 <body>
 <header>
-<h1>Meu Portfólio</h1>
-<nav>
-37
-<a href="#sobre">Sobre</a>
-<a href="#projetos">Projetos</a>
-<a href="#contato">Contato</a>
-</nav>
+    <h1>Meu Portfólio</h1>
+    <nav>
+        <a href="#sobre">Sobre</a>
+        <a href="#projetos">Projetos</a>
+        <a href="#contato">Contato</a>
+    </nav>
 </header>
-<h1>Bem-vindo ao meu portfólio!</h1>
+<main>
+    <h1 id="titulo-boas-vindas">Bem-vindo ao meu portfólio!</h1>
+    <button id="btnMensagem">Clique aqui</button>
+    <p id="mensagem"></p>
+    <button id="btnMostrar">Mostrar imagem</button>
+    <img id="foto" src="perfil.jpeg" style="display: none; opacity: 0; transition: opacity 1s ease;">
+</main>
+
 </body>
-</html>
+<script src="script.js"></script>
+
+</html> 
